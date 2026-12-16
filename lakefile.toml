@@ -1,0 +1,5 @@
+name = "ComputingKnowledge"
+defaultTargets = ["ComputingKnowledge"]
+
+[[lean_lib]]
+name = "ComputingKnowledge"
